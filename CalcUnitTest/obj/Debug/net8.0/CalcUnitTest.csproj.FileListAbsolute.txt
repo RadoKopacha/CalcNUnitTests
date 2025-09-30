@@ -1,0 +1,14 @@
+C:\Users\Admin\Documents\Domashna 11 klas\CalcUnitTest\CalcUnitTest\bin\Debug\net8.0\CalcUnitTest.exe
+C:\Users\Admin\Documents\Domashna 11 klas\CalcUnitTest\CalcUnitTest\bin\Debug\net8.0\CalcUnitTest.deps.json
+C:\Users\Admin\Documents\Domashna 11 klas\CalcUnitTest\CalcUnitTest\bin\Debug\net8.0\CalcUnitTest.runtimeconfig.json
+C:\Users\Admin\Documents\Domashna 11 klas\CalcUnitTest\CalcUnitTest\bin\Debug\net8.0\CalcUnitTest.dll
+C:\Users\Admin\Documents\Domashna 11 klas\CalcUnitTest\CalcUnitTest\bin\Debug\net8.0\CalcUnitTest.pdb
+C:\Users\Admin\Documents\Domashna 11 klas\CalcUnitTest\CalcUnitTest\obj\Debug\net8.0\CalcUnitTest.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Admin\Documents\Domashna 11 klas\CalcUnitTest\CalcUnitTest\obj\Debug\net8.0\CalcUnitTest.AssemblyInfoInputs.cache
+C:\Users\Admin\Documents\Domashna 11 klas\CalcUnitTest\CalcUnitTest\obj\Debug\net8.0\CalcUnitTest.AssemblyInfo.cs
+C:\Users\Admin\Documents\Domashna 11 klas\CalcUnitTest\CalcUnitTest\obj\Debug\net8.0\CalcUnitTest.csproj.CoreCompileInputs.cache
+C:\Users\Admin\Documents\Domashna 11 klas\CalcUnitTest\CalcUnitTest\obj\Debug\net8.0\CalcUnitTest.dll
+C:\Users\Admin\Documents\Domashna 11 klas\CalcUnitTest\CalcUnitTest\obj\Debug\net8.0\refint\CalcUnitTest.dll
+C:\Users\Admin\Documents\Domashna 11 klas\CalcUnitTest\CalcUnitTest\obj\Debug\net8.0\CalcUnitTest.pdb
+C:\Users\Admin\Documents\Domashna 11 klas\CalcUnitTest\CalcUnitTest\obj\Debug\net8.0\CalcUnitTest.genruntimeconfig.cache
+C:\Users\Admin\Documents\Domashna 11 klas\CalcUnitTest\CalcUnitTest\obj\Debug\net8.0\ref\CalcUnitTest.dll

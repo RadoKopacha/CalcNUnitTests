@@ -1,0 +1,88 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Admin\\Documents\\Domashna 11 klas\\CalcUnitTest\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{FE3BCF93-74E4-4FBF-B16E-0A811046DDC7}|CalcTest\\CalcTest.csproj|c:\\users\\admin\\documents\\domashna 11 klas\\calcunittest\\calctest\\unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE3BCF93-74E4-4FBF-B16E-0A811046DDC7}|CalcTest\\CalcTest.csproj|solutionrelative:calctest\\unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE3BCF93-74E4-4FBF-B16E-0A811046DDC7}|CalcTest\\CalcTest.csproj|c:\\users\\admin\\documents\\domashna 11 klas\\calcunittest\\calctest\\calctest.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{FE3BCF93-74E4-4FBF-B16E-0A811046DDC7}|CalcTest\\CalcTest.csproj|solutionrelative:calctest\\calctest.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{800802EA-AC4A-476C-AA53-87CE0287479B}|CalcUnitTest\\CalcUnitTest.csproj|c:\\users\\admin\\documents\\domashna 11 klas\\calcunittest\\calcunittest\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{800802EA-AC4A-476C-AA53-87CE0287479B}|CalcUnitTest\\CalcUnitTest.csproj|solutionrelative:calcunittest\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{800802EA-AC4A-476C-AA53-87CE0287479B}|CalcUnitTest\\CalcUnitTest.csproj|c:\\users\\admin\\documents\\domashna 11 klas\\calcunittest\\calcunittest\\calculator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{800802EA-AC4A-476C-AA53-87CE0287479B}|CalcUnitTest\\CalcUnitTest.csproj|solutionrelative:calcunittest\\calculator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CalcTest",
+              "DocumentMoniker": "C:\\Users\\Admin\\Documents\\Domashna 11 klas\\CalcUnitTest\\CalcTest\\CalcTest.csproj",
+              "RelativeDocumentMoniker": "CalcTest\\CalcTest.csproj",
+              "ToolTip": "C:\\Users\\Admin\\Documents\\Domashna 11 klas\\CalcUnitTest\\CalcTest\\CalcTest.csproj",
+              "RelativeToolTip": "CalcTest\\CalcTest.csproj",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-09-30T18:06:30.1Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "UnitTest1.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Documents\\Domashna 11 klas\\CalcUnitTest\\CalcTest\\UnitTest1.cs",
+              "RelativeDocumentMoniker": "CalcTest\\UnitTest1.cs",
+              "ToolTip": "C:\\Users\\Admin\\Documents\\Domashna 11 klas\\CalcUnitTest\\CalcTest\\UnitTest1.cs",
+              "RelativeToolTip": "CalcTest\\UnitTest1.cs",
+              "ViewState": "AgIAACgAAAAAAAAAAAAkwDkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T18:06:04.599Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Calculator.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Documents\\Domashna 11 klas\\CalcUnitTest\\CalcUnitTest\\Calculator.cs",
+              "RelativeDocumentMoniker": "CalcUnitTest\\Calculator.cs",
+              "ToolTip": "C:\\Users\\Admin\\Documents\\Domashna 11 klas\\CalcUnitTest\\CalcUnitTest\\Calculator.cs",
+              "RelativeToolTip": "CalcUnitTest\\Calculator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T18:05:40.89Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Documents\\Domashna 11 klas\\CalcUnitTest\\CalcUnitTest\\Program.cs",
+              "RelativeDocumentMoniker": "CalcUnitTest\\Program.cs",
+              "ToolTip": "C:\\Users\\Admin\\Documents\\Domashna 11 klas\\CalcUnitTest\\CalcUnitTest\\Program.cs",
+              "RelativeToolTip": "CalcUnitTest\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T18:05:18.194Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
